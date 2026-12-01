@@ -22,7 +22,7 @@
 | 想买搬瓦工但不知道选哪款 | [搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_selector) | 用途、访问区域、预算、使用周期。 |
 | 担心热门套餐缺货 | [搬瓦工库存监控](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_stock) | 当前库存、替代套餐、同系列升级方向。 |
 | 纠结线路和机房 | [搬瓦工套餐和机房选择](https://www.bwhguide.com/plans/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_plans) | CN2 GIA-E、香港、东京、大阪、新加坡、KVM、SLA 的差别。 |
-| 准备买 Cloudways 做 WordPress | [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_cloudways_pricing) | Flexible / Autonomous、云厂商、机房、附加项和最终结账金额。 |
+| 准备买 Cloudways 做 WordPress | [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_cloudways_pricing) | Flexible / Autonomous、云厂商、机房、附加项和最终结账金额。 |
 | 想先找管理、监控、安全工具 | [VPS 工具目录](../README.md) | 先准备测速、监控、安全、面板、备份和自动化工具。 |
 
 ## 不要只看价格
@@ -62,7 +62,7 @@
 - [搬瓦工 VPS 中文购买指南](https://www.bwhguide.com/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_bwhguide)
 - [搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_related_selector)
 - [搬瓦工库存监控](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_related_stock)
-- [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_related_cloudways)
+- [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_buying_checklist_related_cloudways)
 
 ## English Version
 
