@@ -13,7 +13,7 @@ It is not a provider ranking page. The goal is to help you choose useful tools f
 | Secure SSH and system access | fail2ban, CrowdSec, UFW, ssh-audit, Lynis | Do this before exposing services publicly |
 | Manage Docker and self-hosting | Docker, Docker Compose, Portainer, Dockge, Coolify | Useful for small apps, personal services and client projects |
 | Back up data | restic, BorgBackup, rclone, Kopia | A cheap VPS without backup is still a risky VPS |
-| Compare VPS choices | [VPS buying checklist](vps-buying-checklist.md), [BWH Guide](https://www.bwhguide.com/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_home_bwhguide), [Cloudways pricing guide](https://www.cloudwaysguide.com/cloudways-pricing.html?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_home_cloudways_pricing) | Compare use case, region, budget, billing and support needs |
+| Compare VPS choices | [VPS buying checklist](vps-buying-checklist.md), [BWH Guide](https://www.bwhguide.com/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_home_bwhguide), [Cloudways pricing guide](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_home_cloudways_pricing) | Compare use case, region, budget, billing and support needs |
 
 ## Language Entry Points
 
@@ -30,8 +30,8 @@ It is not a provider ranking page. The goal is to help you choose useful tools f
 - [搬瓦工 VPS 中文购买指南](https://www.bwhguide.com/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_bwhguide)
 - [搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_selector)
 - [搬瓦工库存监控](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_stock)
-- [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_cloudways_pricing)
-- [Cloudways 中国用户付款方式](https://www.wpcloudguide.com/payment/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_cloudways_payment)
+- [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_cloudways_pricing)
+- [Cloudways 中国用户付款方式](https://www.tuoguanyunzhuji.com/cloudways-zhuce-fukuan/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=pages_cn_cloudways_payment)
 
 这些链接用于购买前判断，不替代服务商最终购买页。价格、库存、优惠、退款和付款条件仍以对应服务商页面显示为准。
 
