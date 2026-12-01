@@ -10,8 +10,8 @@ This checklist is for developers, site owners and self-hosting users who are com
 |---|---|---|
 | You want a self-managed VPS | Compare route, region, bandwidth, snapshots and your Linux skill level | You manage security, backups, updates and troubleshooting yourself |
 | You are choosing BandwagonHost / 搬瓦工 | [BWH plan selector](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_bwh_selector) and [stock monitor](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_bwh_stock) | Route, datacenter and stock matter more than a single low price |
-| You are choosing Cloudways for WordPress | [Cloudways pricing guide](https://www.cloudwaysguide.com/cloudways-pricing.html?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_pricing) | Managed WordPress cost depends on route, provider, region, add-ons and checkout amount |
-| You prefer Chinese Cloudways guidance | [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_wpcloudguide_pricing) | 中文用户可以先看价格、付款和建站流程 |
+| You are choosing Cloudways for WordPress | [Cloudways pricing guide](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_pricing) | Managed WordPress cost depends on route, provider, region, add-ons and checkout amount |
+| You prefer Chinese Cloudways guidance | [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_wpcloudguide_pricing) | 中文用户可以先看价格、付款和建站流程 |
 | You only need tools | Return to the [VPS tools directory](README.md) | Benchmarking, monitoring, security, panels and backups come first |
 
 ## 1. Workload
@@ -110,9 +110,9 @@ For Cloudways, separate pricing and hosting route first:
 
 Useful entry points:
 
-- [Cloudways pricing guide](https://www.cloudwaysguide.com/cloudways-pricing.html?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_pricing)
-- [Cloudways coupon and checkout notes](https://www.cloudwaysguide.com/cloudways-coupon.html?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_coupon)
-- [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_cn_pricing)
+- [Cloudways pricing guide](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_pricing)
+- [Cloudways coupon and checkout notes](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_coupon)
+- [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cloudways_related_cn_pricing)
 
 ## 中文快速核对
 
@@ -125,7 +125,7 @@ Useful entry points:
 5. 价格、库存、付款周期和退款条件是否都看清楚了？
 6. 有没有提前准备替代方案？
 
-如果你还不确定，可以先从[搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cn_selector)或[Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cn_cloudways)开始。
+如果你还不确定，可以先从[搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cn_selector)或[Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=buying_checklist_cn_cloudways)开始。
 
 ## What This Page Avoids
 
