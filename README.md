@@ -55,6 +55,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 - [YABS](https://github.com/masonr/yet-another-bench-script) - Yet Another Bench Script — CPU, disk, and network benchmarks in one go.
 - [bench.sh](https://bench.sh) - Quick VPS benchmark script covering I/O, speed, and system info.
 - [speedtest-cli](https://github.com/sivel/speedtest-cli) - Command-line interface for testing internet bandwidth using speedtest.net.
+- [vcpu-check](https://github.com/bigdomainhost/vcpu-check) - Shows the guest CPU model and flags and measures CPU steal time to check how shared a VPS's vCPUs are.
 - [LibreSpeed](https://github.com/librespeed/speedtest) - Self-hosted speed test with no Flash, Java, or WebSocket required.
 - [nench](https://github.com/n-st/nench) - VPS benchmark script based on bench.sh with more detailed I/O tests.
 - [Geekbench](https://www.geekbench.com/) - Cross-platform CPU benchmark with an online result database.
