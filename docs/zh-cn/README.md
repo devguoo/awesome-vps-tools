@@ -12,8 +12,8 @@
 | 想买搬瓦工但不知道选哪款 | [搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_selector) | 按用途、区域、预算和使用周期缩小范围 |
 | 担心搬瓦工热门套餐缺货 | [搬瓦工库存监控](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_stock) | 看当前库存、替代套餐和补货关注方向 |
 | 纠结搬瓦工线路和机房 | [搬瓦工套餐和机房选择](https://www.bwhguide.com/plans/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_bwh_plans) | 对比 CN2 GIA-E、香港、东京、大阪、新加坡、KVM 和 SLA |
-| 准备买 Cloudways 做 WordPress | [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_pricing) | 理解 Flexible / Autonomous、云厂商、机房、附加项和最终结账金额 |
-| 需要 Cloudways 付款流程 | [Cloudways 中国用户付款方式](https://www.wpcloudguide.com/payment/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_payment) | 购买前确认付款方式、账单和结账页面显示 |
+| 准备买 Cloudways 做 WordPress | [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_pricing) | 理解 Flexible / Autonomous、云厂商、机房、附加项和最终结账金额 |
+| 需要 Cloudways 付款流程 | [Cloudways 中国用户付款方式](https://www.tuoguanyunzhuji.com/cloudways-zhuce-fukuan/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_payment) | 购买前确认付款方式、账单和结账页面显示 |
 
 ## 中文用户常见判断顺序
 
@@ -33,9 +33,9 @@
 
 ## Cloudways 相关入口
 
-- [Cloudways 中文价格说明](https://www.wpcloudguide.com/pricing/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_pricing_related)
-- [Cloudways 中国用户付款方式](https://www.wpcloudguide.com/payment/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_payment_related)
-- [Cloudways 建站教程](https://www.wpcloudguide.com/tutorial/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_tutorial)
+- [Cloudways 中文价格说明](https://www.tuoguanyunzhuji.com/cloudways-jiage/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_pricing_related)
+- [Cloudways 中国用户付款方式](https://www.tuoguanyunzhuji.com/cloudways-zhuce-fukuan/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_payment_related)
+- [Cloudways 建站教程](https://www.tuoguanyunzhuji.com/cloudways-zhuce-fukuan/?utm_source=github&utm_medium=pages&utm_campaign=awesome_vps_tools&utm_content=zh_home_cloudways_tutorial)
 
 ## 购买前提醒
 
