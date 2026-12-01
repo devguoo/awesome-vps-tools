@@ -18,7 +18,7 @@ GitHub Pages:
 - [搬瓦工 VPS 中文购买指南](https://www.bwhguide.com/?utm_source=github&utm_medium=repo&utm_campaign=awesome_vps_tools&utm_content=readme_cn_top_bwhguide)
 - [搬瓦工套餐推荐器](https://www.bwhguide.com/tools/vps-selector/?utm_source=github&utm_medium=repo&utm_campaign=awesome_vps_tools&utm_content=readme_cn_top_selector)
 - [搬瓦工库存监控](https://www.bwhguide.com/tools/stock-monitor/?utm_source=github&utm_medium=repo&utm_campaign=awesome_vps_tools&utm_content=readme_cn_top_stock)
-- [Cloudways 中文指南：价格、付款、教程和 WordPress 主机](https://www.wpcloudguide.com/?utm_source=github&utm_medium=repo&utm_campaign=awesome_vps_tools&utm_content=readme_cn_top_cloudways)
+- [Cloudways 中文指南：价格、付款、教程和 WordPress 主机](https://www.tuoguanyunzhuji.com/?utm_source=github&utm_medium=repo&utm_campaign=awesome_vps_tools&utm_content=readme_cn_top_cloudways)
 
 这些入口服务中文购买决策，不替代下方工具清单。最终价格、库存、付款和服务条款仍以对应服务商页面为准。
 
