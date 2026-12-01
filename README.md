@@ -223,6 +223,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 ### VPS Review & Comparison
 
 - [LowEndBox](https://lowendbox.com/) - Budget VPS deals and provider reviews.
+- [NodeRings](https://noderings.com) - Marketplace to compare and deploy compute, storage and network offers from many hosting providers in one console, with a CLI and API.
 - [ServerHunter](https://www.serverhunter.com/) - VPS price comparison engine across 50+ providers.
 
 ## 💬 Communities
