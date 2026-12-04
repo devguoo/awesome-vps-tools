@@ -85,6 +85,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 - [Checkmk](https://github.com/Checkmk/checkmk) - Monitoring platform for servers, networks, and cloud infrastructure.
 - [Gatus](https://github.com/TwiN/gatus) - Developer-oriented health dashboard with configurable alerts and conditions for endpoints.
 - [Scrutiny](https://github.com/AnalogJ/scrutiny) - Hard drive S.M.A.R.T. monitoring with a web UI and historical trends.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitoring with uptime history, TLS and domain-registration expiry checks.
 - [Dozzle](https://github.com/amir20/dozzle) - Lightweight real-time Docker container log viewer with a web UI.
 
 ## 🛡️ Security
