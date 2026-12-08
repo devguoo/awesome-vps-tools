@@ -222,6 +222,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 
 ### VPS Review & Comparison
 
+- [ebbr](https://ebbr.dev) - Free directory of published in-stock VPS availability and monthly prices, with a no-login remote MCP.
 - [LowEndBox](https://lowendbox.com/) - Budget VPS deals and provider reviews.
 - [ServerHunter](https://www.serverhunter.com/) - VPS price comparison engine across 50+ providers.
 
