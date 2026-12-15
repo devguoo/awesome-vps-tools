@@ -223,6 +223,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 ### VPS Review & Comparison
 
 - [LowEndBox](https://lowendbox.com/) - Budget VPS deals and provider reviews.
+- [ServerBudget](https://serverbudget.com) - Published VPS and hosting prices with source links and per-dollar hardware comparisons.
 - [ServerHunter](https://www.serverhunter.com/) - VPS price comparison engine across 50+ providers.
 
 ## 💬 Communities
