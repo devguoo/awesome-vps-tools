@@ -176,6 +176,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 - [frp](https://github.com/fatedier/frp) - Fast reverse proxy to expose a local server behind a NAT or firewall.
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Secure tunnel to connect your origin server to Cloudflare without a public IP.
 - [Pangolin](https://github.com/fosrl/pangolin) - Self-hosted, identity-aware tunneled reverse proxy built on WireGuard for secure remote access.
+- [VPNSmith WireGuard Config Generator](https://www.vpnsmith.com/en/tools/wireguard-config-generator) - Free web tool that builds WireGuard server and client .conf files, with keys generated in the browser.
 
 ## 🖥️ OS & Distro
 
