@@ -70,6 +70,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 
 ## 📊 Monitoring
 
+- [Upwatchly Metrics Agent](https://github.com/upWatchly/metrics-agent) - Collect CPU, memory, disk and network metrics on Linux or Windows and send them to an Upwatchly account.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted monitoring tool with a beautiful UI supporting HTTP, TCP, ping, and DNS.
 - [Netdata](https://github.com/netdata/netdata) - Real-time performance monitoring with zero configuration.
 - [Prometheus](https://github.com/prometheus/prometheus) - Monitoring system with a time series database and alerting.
