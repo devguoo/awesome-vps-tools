@@ -72,6 +72,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted monitoring tool with a beautiful UI supporting HTTP, TCP, ping, and DNS.
 - [Netdata](https://github.com/netdata/netdata) - Real-time performance monitoring with zero configuration.
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) - Send Docker container starts, exits, restarts and health status changes to Telegram.
 - [Prometheus](https://github.com/prometheus/prometheus) - Monitoring system with a time series database and alerting.
 - [Grafana](https://github.com/grafana/grafana) - Visualization and analytics platform for monitoring data.
 - [Zabbix](https://github.com/zabbix/zabbix) - Enterprise-class open-source monitoring solution.
