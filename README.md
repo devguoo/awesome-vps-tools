@@ -133,6 +133,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 - [CyberPanel](https://github.com/usmannasir/cyberpanel) - Web hosting control panel powered by OpenLiteSpeed.
 - [HestiaCP](https://github.com/hestiacp/hestiacp) - Lightweight and open-source web server control panel.
 - [Coolify](https://github.com/coollabsio/coolify) - Self-hosted Heroku/Netlify/Vercel alternative.
+- [Shipkeep](https://github.com/shipkeepdev/shipkeep) - Deploy Docker applications to multiple VPSs through outbound agents without storing root SSH keys in the panel.
 - [Termix](https://github.com/Termix-SSH/Termix) - Web-based server management platform with SSH terminal, tunneling, and file editing.
 
 ## 💾 Backup & Snapshot
