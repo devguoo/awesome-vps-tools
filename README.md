@@ -222,6 +222,7 @@ Use this list to find practical tools for managing, testing, securing and operat
 
 ### VPS Review & Comparison
 
+- [compute-price-index](https://github.com/true-compute/compute-price-index) - Daily CC-BY-4.0 CSV/JSON dataset of 1,845 VPS plans tracking renewal jumps and 24-month TCO, paired with the [offers.ninja](https://offers.ninja/) web index.
 - [LowEndBox](https://lowendbox.com/) - Budget VPS deals and provider reviews.
 - [ServerHunter](https://www.serverhunter.com/) - VPS price comparison engine across 50+ providers.
 
